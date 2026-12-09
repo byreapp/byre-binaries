@@ -62,8 +62,8 @@
   },
   "valkey": {
     "versions": [
-      "9.2.0",
-      "9.1.4"
+      "9.2.2",
+      "9.1.5"
     ],
     "platforms": [
       "macos-arm64",
